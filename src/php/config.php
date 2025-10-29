@@ -1,6 +1,6 @@
 <?php
-define('DB_SERVER', 'localhost');
-define('DB_USERNAME', 'root'); // Cambia esto por tu usuario de DB
+define('DB_SERVER', '192.168.1.7');
+define('DB_USERNAME', 'admin'); // Cambia esto por tu usuario de DB
 define('DB_PASSWORD', '');     // Cambia esto por tu contraseña de DB
 define('DB_NAME', 'activos'); // Cambia esto por el nombre de tu DB
 
